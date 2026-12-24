@@ -1,0 +1,22 @@
+# Render Blueprint: New > Blueprint, pick your repository, then fill in the values it asks for.
+services:
+  - type: web
+    name: averon-hotel
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: NODE_ENV, value: production }
+      - { key: SITE_URL, sync: false }
+      - { key: ADMIN_EMAIL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: TURSO_DATABASE_URL, sync: false }
+      - { key: TURSO_AUTH_TOKEN, sync: false }
+      - { key: PAYSTACK_SECRET_KEY, sync: false }
+      - { key: PAYSTACK_WEBHOOK_SECRET, sync: false }
+      - { key: BREVO_API_KEY, sync: false }
+      - { key: BREVO_SENDER_EMAIL, sync: false }
+      - { key: HOTEL_EMAIL, sync: false }

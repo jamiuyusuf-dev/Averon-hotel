@@ -1,0 +1,13 @@
+{
+  "name": "averon-hotel",
+  "version": "1.0.0",
+  "description": "AVERON Hotel & Suites: animated, responsive hotel website with online booking and an admin dashboard. Paystack, Turso and Brevo. No dependencies.",
+  "private": true,
+  "main": "backend/server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node --test"
+  }
+}

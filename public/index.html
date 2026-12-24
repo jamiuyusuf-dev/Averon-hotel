@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AVERON Hotel & Suites · Luxury stay in Victoria Island, Lagos</title>
+<meta name="description" content="AVERON is a boutique luxury hotel on Victoria Island, Lagos. Rooms and suites, rooftop pool, spa and modern Nigerian dining. Book direct online.">
+<meta name="theme-color" content="#0c1411">
+<meta property="og:title" content="AVERON Hotel & Suites · Lagos"><meta property="og:description" content="Where Lagos comes to rest. Book direct.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main>
+<!-- HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="hero-media" id="hero-media" aria-hidden="true"></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="container hero-copy">
+    <span class="hero-badge"><i></i>Victoria Island · Lagos · Book direct and save</span>
+    <h1 data-split>Where Lagos <em class="g">comes to rest.</em></h1>
+    <p class="lead" data-reveal style="--d:.5s">A boutique hotel of 35 rooms and suites, a rooftop pool, a quiet spa and a kitchen that cooks over fire. Book direct for the best rate.</p>
+    <div class="hero-actions" data-reveal style="--d:.7s">
+      <a class="btn" href="/rooms">Explore rooms <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="/experiences">Dining & spa</a>
+    </div>
+  </div>
+  <div class="container" style="position:relative">
+    <form class="bar" id="bar" aria-label="Check availability" data-reveal style="--d:.9s">
+      <div id="dr"></div>
+      <div id="gs"></div>
+      <button class="btn" type="submit">Check availability</button>
+    </form>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- INTRO -->
+<section class="sec">
+  <div class="container intro">
+    <div>
+      <span class="eyebrow" data-reveal>The hotel</span>
+      <h2 data-split>A calm place in a fast city.</h2>
+      <p class="lead" data-reveal style="margin-top:22px">AVERON was designed around one idea: that rest is a luxury worth getting right. Warm timber, deep linen, honest service and a team that remembers how you take your coffee.</p>
+      <p data-reveal style="color:var(--muted)">Minutes from Eko Atlantic, the beaches and the business district, with silent rooms, fast Wi-Fi and 24-hour power.</p>
+      <div class="stats" style="margin-top:34px" data-reveal>
+        <div><b data-count="35">0</b><span>Rooms & suites</span></div>
+        <div><b data-count="24" data-suffix="/7">0</b><span>Power & concierge</span></div>
+        <div><b data-count="25" data-suffix="m">0</b><span>Rooftop pool</span></div>
+        <div><b data-count="10" data-suffix="min">0</b><span>To Eko Atlantic</span></div>
+      </div>
+    </div>
+    <div class="arch-media mask" data-reveal="zoom"><div class="media" data-scene="lobby" data-palette="green" data-photo="/images/lobby.jpg" data-parallax=".04" style="height:112%;top:-6%"></div></div>
+  </div>
+</section>
+
+<!-- 3D RING GALLERY -->
+<section class="ring" id="ring" aria-label="Photo gallery. Scroll or drag to turn.">
+  <div class="ring-stick"><canvas aria-hidden="true"></canvas>
+    <div class="ring-head container"><span class="eyebrow" style="justify-content:center">Look around</span><h2>Step <em class="g">inside</em></h2></div>
+    <div class="ring-cap"><h3>The lobby</h3><p>Warm timber, deep linen, and a team that knows your name.</p><span class="hint">Scroll or drag to turn</span></div>
+  </div>
+</section>
+
+<!-- ROOMS RAIL -->
+<section class="sec dark" id="rooms" data-rail>
+  <div class="container">
+    <div class="sec-head">
+      <div><span class="eyebrow">Stay</span><h2 data-split>Rooms & suites</h2></div>
+      <div style="display:grid;gap:22px;justify-items:start"><p>Five ways to stay, from a quiet classic room to the entire top floor.</p>
+        <div class="rail-ctrl"><button data-prev aria-label="Previous rooms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button data-next aria-label="Next rooms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    </div>
+  </div>
+  <div class="container"><div class="rail" id="room-rail"><div class="skeleton" style="flex-basis:380px"></div><div class="skeleton" style="flex-basis:380px"></div><div class="skeleton" style="flex-basis:380px"></div></div></div>
+  <div class="container" style="margin-top:30px"><a class="link-arrow" href="/rooms">See all rooms <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-head"><div><span class="eyebrow">Experiences</span><h2 data-split>Beyond the room</h2></div><p>Eat well, swim high, switch off. Hover or tap a panel to explore.</p></div>
+    <div class="panels" id="panels">
+      <a class="panel act" href="/experiences#dining" data-reveal><div class="media" data-scene="dining" data-palette="brown" data-photo="/images/experiences/dining.jpg"></div><div class="in"><h3>Saffron & Salt</h3><p>Modern Nigerian cooking on an open fire. Breakfast to late dinner.</p><span class="link-arrow">Dining</span></div></a>
+      <a class="panel" href="/experiences#pool" data-reveal style="--d:.1s"><div class="media" data-scene="pool" data-palette="teal" data-photo="/images/experiences/pool.jpg"></div><div class="in"><h3>Sky Lagoon</h3><p>A 25-metre rooftop pool with cabanas and a golden-hour bar.</p><span class="link-arrow">Rooftop pool</span></div></a>
+      <a class="panel" href="/experiences#spa" data-reveal style="--d:.2s"><div class="media" data-scene="spa" data-palette="green" data-photo="/images/experiences/spa.jpg"></div><div class="in"><h3>The Still Room</h3><p>Massage, steam and a heated plunge pool. Nothing to do but breathe.</p><span class="link-arrow">Spa & wellness</span></div></a>
+      <a class="panel" href="/experiences#events" data-reveal style="--d:.3s"><div class="media" data-scene="lobby" data-palette="night" data-photo="/images/experiences/events.jpg"></div><div class="in"><h3>Events</h3><p>A 200-seat ballroom, boardrooms and a garden terrace.</p><span class="link-arrow">Meetings & events</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+<!-- WHY BOOK DIRECT -->
+<section class="sec sand">
+  <div class="container feature">
+    <div class="f-media mask" data-reveal="zoom"><div class="media" data-scene="terrace" data-palette="teal" data-photo="/images/terrace.jpg" data-parallax=".05" style="height:114%;top:-7%"></div></div>
+    <div class="f-body">
+      <span class="eyebrow" data-reveal>Book direct</span>
+      <h2 data-split>Little things, done properly.</h2>
+      <ul class="ticks" data-reveal>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Best rate, always.</b> No booking-site markups when you reserve with us.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Free cancellation</b> up to 48 hours before arrival.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Airport pick-up</b> with a driver who tracks your flight.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Stable power & fast Wi-Fi</b> in every room, around the clock.</span></li>
+      </ul>
+      <a class="btn dark" href="/book">Plan your stay <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTES -->
+<section class="sec dark">
+  <div class="container"><div class="quotes" id="quotes" data-reveal></div></div>
+</section>
+
+<!-- CTA -->
+<section class="sec tight">
+  <div class="container"><div class="cta" data-reveal="zoom">
+    <div><span class="eyebrow">Stay in touch</span><h2>Quiet offers, a few times a year.</h2></div>
+    <div><p style="color:var(--muted-l)">Seasonal packages and early access to new rooms. No spam, ever.</p>
+      <form class="inline-form" data-newsletter><label class="sr" for="nl">Email</label><input id="nl" type="email" required placeholder="Your email address" autocomplete="email"><button class="btn" type="submit">Subscribe</button></form></div>
+  </div></div>
+</section>
+</main>
+<script src="/photos.js"></script>
+<script src="/js/photos-remote.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/home.js"></script>
+<script type="module" src="/js/hero3d.js"></script>
+<script type="module" src="/js/ring3d.js"></script>
+</body>
+</html>

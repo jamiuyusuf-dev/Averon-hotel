@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Admin · AVERON Hotel</title>
+<meta name="description" content="Hotel admin dashboard.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0c1411">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-solid-nav>
+<main class="admin"><div class="container" style="padding-block:34px 80px">
+<div id="login" class="login-box card" hidden><h2 style="font-size:2rem;margin-bottom:6px">Staff sign in</h2><p class="note">Use your own staff account.</p>
+<form class="form" id="lform"><div class="in-wrap"><label for="le">Email</label><input id="le" type="email" autocomplete="username" required></div><div class="in-wrap"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required></div><div class="msg err" id="lerr" role="alert" hidden></div><button class="btn dark" type="submit">Sign in</button><button class="btn line sm" type="button" id="forgot">Forgot password?</button></form>
+<form class="form" id="rform" hidden><div class="in-wrap"><label for="np">New password (10+ characters)</label><input id="np" type="password" autocomplete="new-password" minlength="10" required></div><div class="msg err" id="rerr" role="alert" hidden></div><button class="btn dark" type="submit">Save password</button></form></div>
+<div id="app" hidden>
+ <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px"><h1 style="font-size:clamp(2rem,5vw,3rem)">Front desk</h1><span style="display:flex;gap:10px;align-items:center"><span class="note" id="who"></span><button class="btn line sm" id="logout">Sign out</button></span></div>
+ <div class="tabs" role="tablist"><button role="tab" data-tab="overview" aria-selected="true">Overview</button><button role="tab" data-tab="bookings" aria-selected="false">Bookings <span class="n" id="n-b" hidden></span></button><button role="tab" data-tab="rooms" aria-selected="false">Rooms & rates</button><button role="tab" data-tab="messages" aria-selected="false">Messages <span class="n" id="n-m" hidden></span></button><button role="tab" data-tab="staff" aria-selected="false" data-owner hidden>Staff</button><button role="tab" data-tab="logins" aria-selected="false" data-owner hidden>Login history</button></div>
+ <div id="view" aria-live="polite"></div>
+</div></div></main>
+<script src="/photos.js"></script>
+<script src="/js/photos-remote.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

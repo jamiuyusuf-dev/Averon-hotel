@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Book your stay · AVERON Hotel & Suites</title>
+<meta name="description" content="Check live availability and reserve your room at AVERON Hotel & Suites, Victoria Island, Lagos. Best rate when you book direct.">
+<meta name="theme-color" content="#0c1411">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main><section class="page-hero"><svg class="arch-deco" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><path d="M8 46V22a16 16 0 0 1 32 0v24M15 46V23a9 9 0 0 1 18 0v23M24 46V14"/></svg><div class="container"><span class="eyebrow">Reservations</span><h1 data-split>Book your <em class="g">stay</em></h1></div></section>
+<section class="sec tight"><div class="container">
+ <ol class="steps" style="padding:0" aria-label="Booking steps"><li class="on"><i>1</i>Dates & room</li><li><i>2</i>Your details</li><li><i>3</i>Confirmation</li></ol>
+
+ <div id="s1">
+  <form class="bar" id="s1form" style="box-shadow:0 10px 40px -20px rgba(12,20,17,.35);border:1px solid var(--line-d);margin-bottom:30px" aria-label="Search dates"><div id="dr"></div><div id="gs"></div><button class="btn" type="submit">Check availability</button></form>
+  <div id="results" aria-live="polite"><div class="empty">Choose your dates to see available rooms.</div></div>
+ </div>
+
+ <div id="s2" hidden>
+  <div class="book-grid">
+   <form class="card form" id="s2form" novalidate>
+    <h2 style="font-size:2rem">Your details</h2>
+    <div class="row2"><div class="in-wrap"><label for="name">Full name</label><input id="name" name="name" type="text" required autocomplete="name"></div><div class="in-wrap"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div></div>
+    <div class="row2"><div class="in-wrap"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+234…"></div>
+     <div class="in-wrap"><label for="arrival">Expected arrival</label><select class="in" id="arrival" name="arrival"><option value="">I'm not sure yet</option><option>Before noon</option><option>12 noon to 4 PM</option><option>4 PM to 8 PM</option><option>After 8 PM</option></select></div></div>
+    <div class="in-wrap"><span class="lbl">Make it better</span><div id="extras" style="display:grid;gap:10px"></div></div>
+    <div class="in-wrap"><label for="requests">Special requests</label><textarea id="requests" name="requests" placeholder="Early check-in, extra pillows, celebrating something…"></textarea></div>
+    <div class="msg err" id="err" role="alert" hidden></div>
+    <p class="note" style="margin:0">By reserving you agree to our cancellation policy: free cancellation up to 48 hours before arrival. <span id="paynote">You'll pay after booking.</span></p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn line" type="button" id="back1">Back</button><button class="btn" type="submit">Confirm reservation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+   </form>
+   <aside class="aside"><div class="summary" id="sum"></div></aside>
+  </div>
+ </div>
+
+ <div id="s3" hidden><div class="done-card" id="done"></div></div>
+</div></section>
+</main>
+<script src="/photos.js"></script>
+<script src="/js/photos-remote.js"></script>
+<script src="/js/site.js"></script>
+<script src="/js/booking.js"></script>
+</body>
+</html>
